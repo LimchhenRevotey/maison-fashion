@@ -161,7 +161,7 @@ header {
 
 .hero-image {
     flex: 1;
-    animation: fadeIn 1.5s ease;
+    animation: fade-in 1.5s ease;
 }
 
 .hero-image img {
@@ -202,6 +202,7 @@ header {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 22px;
+    animation: fadeUp 1s ease;
 }
 
 .collection-card {
@@ -249,6 +250,7 @@ header {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
+    animation: fade-in 1s ease;
 }
 
 .product-card {
